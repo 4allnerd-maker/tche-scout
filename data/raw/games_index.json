@@ -10752,15 +10752,7 @@
     "ano": 2026,
     "fase_id": 4617,
     "fase_nome": "Final",
-    "sumula_id": null,
-    "sumula_url": null,
-    "data": "09/12/2026",
-    "situacao": "A_REALIZAR",
-    "mandante": "Internacional",
-    "visitante": "Grêmio",
-    "placar_mandante": null,
-    "placar_visitante": null,
-    "hora": "20:00",
-    "estadio": "Francisco Novelletto - Porto Alegre"
+    "sumula_id": "61028",
+    "sumula_url": "https://conteudo.cbf.com.br/federacoes/16/sumulas/2026/61028.pdf"
   }
 }
